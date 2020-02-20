@@ -3,10 +3,10 @@
 Oppmøte: Jenny, Kenny, Magnus og Mathias
 
 ## Siden sist
-Jenny: Prøvd å teste brettet. Laget noen tester for program kortene, kort-hånden og dekket. Og testet funksjonene i Direction Enum.
-Magnus: Laget manyscreen. Laget brett. 
-Mathias: Laget cardDeck, cardHand, programCard. Direction Enums med funksjoner.
-Kenny: Lest om GUIen.
+Jenny: Prøvd å teste brettet. Laget noen tester for program kortene, kort-hånden og dekket. Og testet funksjonene i Direction Enum.    
+Magnus: Laget manyscreen. Laget brett.   
+Mathias: Laget cardDeck, cardHand, programCard. Direction Enums med funksjoner.   
+Kenny: Lest om GUIen.   
 
 ## Videre
 ### Assignment 2:
