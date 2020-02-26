@@ -14,6 +14,7 @@ Kenny:
 * Write down known bugs
 * Do task 2
 * Read the obligatory and make the final finnish
+* Make so the player doesn't overwrite the other (!!)
 
 ## The way forward
 * 
