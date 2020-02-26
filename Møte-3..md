@@ -18,4 +18,5 @@ Kenny:
 * Make so the player doesn't overwrite the other (!!)
 
 ## The way forward
+* Next iteration we should make one issue. Then the description of that issue should be the user story for that "krav". 
 * 
