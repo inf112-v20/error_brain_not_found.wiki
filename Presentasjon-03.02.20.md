@@ -11,7 +11,7 @@ Har virket ok. Vi har delt gruppen inn i ansvarsområder, og prøver å holde os
 
 2)Hva har fungert best frem til nå?
 
-Bruken av scrum med cross functional team har fungert strålende. Det har hjulpet oss å minke arbeidsmengden på hver oppgave/iterasjon/task.
+Bruken av scrum med cross functional team har fungert. Det har hjulpet oss å minke arbeidsmengden på hver oppgave/iterasjon/task.
 
 3)Hva har dere lært mest av frem til nå?
 
