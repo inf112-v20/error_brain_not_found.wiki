@@ -3,10 +3,10 @@
 Oppmøte:Jenny, Magnus, Kenny, Abdul
 
 ## Siden sist
-Jenny: Made user stories and tests 
-Magnus: Improved move player and how the graphics are updated
+Jenny: Made user stories and tests  
+Magnus: Improved move player and how the graphics are updated  
 Mathias: Made flags and crash handling in board. And wrote some of the `ObligatoriskOppgave2.md`.   
-Abdul: 
+Abdul:  
 Kenny: Made boards
 
 ## TODO this meeting
