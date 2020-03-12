@@ -8,7 +8,7 @@ Jenny: Testet veggene
 Magnus: gameloop, backup, programCrads, refaktorert skjermene  
 Mathias: Rotatepads   
 Abdul:  
-Kenny: 
+Kenny: Lydeffekter, menuScreen, refactorert/slettet ubrukte klasser
 
 ## The way forward
 Laser  
