@@ -4,7 +4,7 @@ Oppmøte: Mathias, Magnus.
 **KoronaRIP**
 
 ## Siden sist
-Jenny: Testet veggene 
+Jenny: Testet veggene   
 Magnus: gameloop, backup, programCrads, refaktorert skjermene  
 Mathias: Rotatepads   
 Abdul:  
