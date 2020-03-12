@@ -1,15 +1,22 @@
 # Møtereferat 13.03
 
-Oppmøte:
+Oppmøte: Mathias, Magnus.  
+**KoronaRIP**
 
 ## Siden sist
 Jenny:   
-Magnus:   
-Mathias:    
+Magnus: gameloop, backup, programCrads, refaktorert skjermene  
+Mathias: Rotatepads   
 Abdul:  
 Kenny: 
 
-## TODO this meeting
-
-
 ## The way forward
+Laser
+Belts
+RotatePads
+Working gameloop - bare at det er en loop, som kan gå av seg selv ATM
+MenuScreen - Skal kunne velge brett
+Liv på roboter
+Damagetoken 
+See the cards - se hånden til kortene
+Tester til alt som blir ferdig
