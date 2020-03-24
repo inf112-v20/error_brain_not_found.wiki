@@ -16,4 +16,4 @@ Abdul: Refactoring !
 Kenny: Jobbet med knapper
 
 ## The way forward
-Følge opp om issuene til neste bolig
+Følge opp om issuene til neste oblig
