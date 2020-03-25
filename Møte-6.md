@@ -1,6 +1,6 @@
 # Møtereferat 19.03
 
-Oppmøte: Mathias, Magnus, Kenny, Abdul   
+Oppmøte: Mathias, Magnus, Kenny, Abdul, Jenny   
 
 
 ## Siden sist
