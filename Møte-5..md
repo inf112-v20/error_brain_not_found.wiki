@@ -1,18 +1,14 @@
 # Møtereferat 19.03
 
-Oppmøte:   
+Oppmøte: Magnus, Mathias, Jenny, Kenny, Abdul  
 
 
-## Siden sist
+## Siden sist  
 
-Jenny:
-  
-Magnus:
- 
-Mathias:
- 
-Abdul:
+Jenny: Laget tester  
+Magnus: Game loop
+Mathias: Belter og rotatepads
+Kenny: MenuScreen og GameScreen
+Abdul: ???
   
 Kenny: Select map fra meny, refaktorert, skins
-
-## The way forward
