@@ -19,8 +19,7 @@ Kenny: Startet med visning av programkort, mute knapp
 * Skrive md (Mathias, Jenny)  
 * Tester til alt som testes skal (Jenny)  
 * Brukerhistorier (Jenny, Mathias)  
-* Powerdown (kan ikke bevege seg, mister alle dmg tokens, kan ta skade, kan bli dyttet) (Magnus)  
-
-## Videre
-* To møter i uken fra uke 16
-* 
+* Powerdown (kan ikke bevege seg, mister alle dmg tokens, kan ta skade, kan bli dyttet) (Magnus kanskje)  
+  
+## Videre  
+* To møter i uken fra uke 16  
