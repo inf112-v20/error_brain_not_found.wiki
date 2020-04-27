@@ -10,7 +10,7 @@ Abdul:
 Kenny:   
 
 ### Sak 0
-Hvorfor er board en **public** variabel I game? Burde vi kanskje gå igjennom å se om vi har noen ting som er public som kan være private?
+Hvorfor er board en **public** variabel I game? Burde vi kanskje gå igjennom å se om vi har noen ting som er public som kan være private? Hvorfor har vi delt opp funksjonen i boardLayers? Alle gjør det samme?
 
 ### Sak 1 - LAN  
 * **_TRENGER gjennomgang av hvordan LAN funker_**
