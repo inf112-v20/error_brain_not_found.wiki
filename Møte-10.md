@@ -3,11 +3,11 @@
 Oppmøte: Mathias, Kenny, Abdul
   
 ## Siden sist
-Jenny: Lan
-Magnus: Belter, programkort
-Mathias: Belter, skrevet md
-Abdul: prefrences
-Kenny: litt programkort
+Jenny: Lan  
+Magnus: Belter, programkort  
+Mathias: Belter, skrevet md  
+Abdul: prefrences  
+Kenny: litt programkort  
   
 ## Hva mangler vi?  
 * Preferences (Abdul, Kenny)  
