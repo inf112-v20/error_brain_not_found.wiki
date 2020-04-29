@@ -20,6 +20,6 @@ Kenny: Grafiske forbedringer
 * MVP
 
 ## Til neste uke
-Komme i mål med de fleste MVP'ene
-Bruker historiene burde bli ferdige
-Prefrences oppdatering
+Komme i mål med de fleste MVP'ene.  
+Bruker historiene burde bli ferdige.  
+Prefrences oppdatering.  
