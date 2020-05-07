@@ -1,6 +1,6 @@
 # Møtereferat 31. 04  
   
-Oppmøte: Alle samman!
+Oppmøte: Jenny, Mathias, Kenny og Magnus
   
 ## Siden sist
 Jenny: Powerups 
